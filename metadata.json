@@ -1,0 +1,6 @@
+{
+  "name": "Super Signal I7",
+  "description": "Live XAUUSD marktanalyse, automatische structuurdetectie, Snelle Signalen en directe setup- en koersnotificaties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
